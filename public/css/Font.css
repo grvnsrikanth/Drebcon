@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'Raqupine Regular';
+  src: url('../css/fonts/Raqupine.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+/* body {
+  font-family: 'Raqupine Regular';
+} */

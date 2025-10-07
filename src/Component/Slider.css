@@ -1,0 +1,43 @@
+.slider-container {
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+  }
+  
+  .slider-heading {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .slider {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+  }
+  
+  .slide-track {
+    display: flex;
+    animation: scroll 6s linear infinite;
+  }
+  
+  .slide {
+    flex: 0 0 33.33%; /* Adjust width for three images */
+    box-sizing: border-box;
+  }
+  
+  .slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
