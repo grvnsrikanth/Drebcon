@@ -1,3 +1,4 @@
 src/img/envision/geospatial/12784355_3840_2160_24fps.mp4 filter=lfs diff=lfs merge=lfs -text
 src/img/envision/engineering/12796797_3840_2160_30fps.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
