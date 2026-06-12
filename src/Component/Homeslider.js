@@ -5,8 +5,8 @@ import cmImg from "../img/envision/homeservices/banner/banner3.jpg";
 // import hospitalityImg from "../img/envision/homeservices/banner/home-b4.jpg";
 import sshImg from "../img/envision/homeservices/banner/banner2.jpg";
 import specialtyImg from "../img/envision/homeservices/banner/home-b5.jpg";
-import galleryImg6 from "../img/ssh-img.png";
-import galleryImg7 from "../img/image-7.jpg";
+import galleryImg6 from "../img/envision/homeservices/banner/landingtwo.jpeg";
+import galleryImg7 from "../img/envision/homeservices/banner/landingone.jpeg";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
@@ -61,10 +61,10 @@ const GallerySlider = () => {
                   aria-label="breadcumb"
                   style={{
                     backgroundImage: `url(${cmImg})`,
-                    height: "750px", 
+                    height: "750px",
                     backgroundSize: "cover",
                     backgroundPosition: "center",
-                    marginTop:"50px"
+                    marginTop: "50px"
                   }}
                 >
                   <div className="container-fluid">
@@ -72,7 +72,7 @@ const GallerySlider = () => {
                       <div className="col-12">
                         <div className="main">
                           <div className="bread">
-                            
+
 
                           </div>
                         </div>
@@ -133,12 +133,40 @@ const GallerySlider = () => {
                   </div>
                 </section>
               </div>
+
+
+
+              <div className="item">
+                <section
+                  className="breadcumb"
+                  aria-label="breadcumb"
+                  style={{
+                    backgroundImage: `url(${specialtyImg})`,
+                    height: "750px",
+                    backgroundSize: "cover",
+                    backgroundPosition: "center",
+                  }}
+                >
+                  <div className="container-fluid">
+                    <div className="row">
+                      <div className="col-12">
+                        <div className="main">
+                          <div className="bread">
+
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
               {/* <div className="item">
                 <section
                   className="breadcumb"
                   aria-label="breadcumb"
                   style={{
-                    backgroundImage: `url(${hospitalityImg})`,
+                    backgroundImage: `url(${galleryImg6})`,
                     height: "750px", // Increased height for image
                     backgroundSize: "cover",
                     backgroundPosition: "center",
@@ -149,7 +177,7 @@ const GallerySlider = () => {
                       <div className="col-12">
                         <div className="main">
                           <div className="bread">
-                          
+
 
                           </div>
                         </div>
@@ -158,15 +186,13 @@ const GallerySlider = () => {
                   </div>
                 </section>
               </div> */}
-
-
               <div className="item">
                 <section
                   className="breadcumb"
                   aria-label="breadcumb"
                   style={{
-                    backgroundImage: `url(${specialtyImg})`,
-                    height: "750px", 
+                    backgroundImage: `url(${galleryImg7})`,
+                    height: "750px", // Increased height for image
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                   }}
@@ -176,7 +202,7 @@ const GallerySlider = () => {
                       <div className="col-12">
                         <div className="main">
                           <div className="bread">
-                  
+
 
                           </div>
                         </div>
@@ -185,7 +211,6 @@ const GallerySlider = () => {
                   </div>
                 </section>
               </div>
-
             </Slider>
           </div>
         </div>
